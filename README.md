@@ -4,9 +4,7 @@
 
 I build AI systems that run themselves, and the rules that keep them safe. Always happy to connect and talk through ideas and projects.
 
-Staff-level software engineer, 15 years. Distributed systems, cloud-native backends, and — for the last while — building complete products solo with AI coding tools.
-
-Currently in-house at a large software company, on serverless backend services and a cross-platform player. Before that, backend systems at two e-commerce companies and seven years at a consumer electronics manufacturer.
+Software engineer, 15 years in distributed systems and cloud-native backends. These days I build AI agents and test how they break.
 
 ### Things I've shipped solo
 
