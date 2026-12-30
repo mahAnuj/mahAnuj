@@ -8,9 +8,7 @@ Software engineer, 15 years in distributed systems and cloud-native backends. Th
 
 ### Things I've shipped solo
 
-Three production platforms, built end-to-end by one person using AI-assisted development. Architecture, data pipelines, and infrastructure are mine; Claude Code did a lot of the typing.
-
-**[VivaTrades](https://vivatrades.in)** — Structured analysis for the NIFTY 500. A nightly pipeline ingests fundamentals, technicals, and news for 500 NSE-listed stocks and synthesises each into a written report — snapshot, strengths, weaknesses, peer ranking, risk flags. Also houses a strategy backtesting engine over 20 years of data with walk-forward validation for out-of-sample testing. Free, no signup.
+Two production platforms, built end-to-end by one person using AI-assisted development. Architecture, data pipelines, and infrastructure are mine; Claude Code did a lot of the typing.
 
 **[Shubh Bhagya](https://shubhagya.com)** — Vedic astrology, computed properly. Sidereal Lahiri chart math on Swiss Ephemeris, driving Janma Kundli generation, Vimshottari Dasha periods, daily Panchang, Ashtakoot matching, and a classical muhurat finder that applies tithi, nakshatra, Panchak, Chaturmas and Nitya Yoga rules. 76 explainers, cited to source texts.
 
@@ -41,4 +39,4 @@ AI security and governance writing, from audits of my own systems:
 
 LLM pipelines that do real work rather than demos — retrieval, synthesis, evaluation. Agent tooling and MCP. The engineering question I find most interesting right now is how far one experienced engineer can go with these tools, and where the ceiling actually is.
 
-📫 mahajananuj07@gmail.com · [anujmahajan.com](https://anujmahajan.com) · [Get in touch](https://anujmahajan.com/contact)
+📫 anuj@anujmahajan.com · [anujmahajan.com](https://anujmahajan.com) · [Get in touch](https://anujmahajan.com/contact)
