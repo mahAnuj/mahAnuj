@@ -39,4 +39,4 @@ AI security and governance writing, from audits of my own systems:
 
 LLM pipelines that do real work rather than demos — retrieval, synthesis, evaluation. Agent tooling and MCP. The engineering question I find most interesting right now is how far one experienced engineer can go with these tools, and where the ceiling actually is.
 
-📫 anuj@anujmahajan.com · [anujmahajan.com](https://anujmahajan.com) · [Get in touch](https://anujmahajan.com/contact)
+More: [anujmahajan.com](https://anujmahajan.com)
